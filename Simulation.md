@@ -87,7 +87,18 @@ What I currently found out about these params:
 | kd    |d | d | ex|
 | kp    |d | d |dd|
 
-Note in my project I use [urdf](http://wiki.ros.org/urdf/XML) for joints and links and for additional gazebo parameters I use the gazebo-reference tag (see for example the _bb_description/urdf/bb_double_wheel.gazebo.xacro _ file). Everything within the gazebo-reference tag is then parsed to sdf which is used by gazebo. There are [short forms](http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros) like the > <mu1> tag which is parsed to sdf as I guess: ??? **TODO** 
+Note in my project I use [urdf](http://wiki.ros.org/urdf/XML) for joints and links and for additional gazebo parameters I use the gazebo-reference tag (see for example the _/urdf/bb_double_wheel.gazebo.xacro_ file). Everything within the gazebo-reference tag is then parsed to sdf which is used by gazebo. There are [short forms](http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros) like the mu1 tag or kp tag which is parsed to sdf as:
+
+        <surface>
+          <friction>
+              <friction>
+                <ode>
+
+               </ode>
+             </friction>
+          </friction>
+        </surface>
+
 The sdf file [specification](http://sdformat.org/spec?ver=1.5&elem=collision#ode_fdir1).
 
 Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
