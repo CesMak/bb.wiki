@@ -83,11 +83,10 @@ What I currently found out about these params:
 | ------------- |-------------| -------------| --|
 | mu1    | Is the Coulomb friction coefficient for the first friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) | 0.6 (wood)
 | mu2    | Is the Coulomb friction coefficient for the second friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) | 0.6 (wood)
-| kp    |d | d |ex|
-| kd    |d | d | ex|
-| kp    |d | d |dd|
+| kp    |Contact stiffness for rigid body contacts as defined by ODE. ( [ODE uses erp and cfm](http://www.ode.org/ode-latest-userguide.html#sec_7_3_7), (Is this still [true](http://answers.gazebosim.org/question/13807/is-soft_cfm-and-soft_erp-utilized-by-ode/)?), which is then mapped to kp and kd) | - |1+e5...1+e13|
+| kd    |Contact damping for rigid body contacts as defined by ODE. | - | 1...100|
 
-Note in my project I use [urdf](http://wiki.ros.org/urdf/XML) for joints and links and for additional gazebo parameters I use the gazebo-reference tag (see for example the _/urdf/bb_double_wheel.gazebo.xacro_ file). Everything within the gazebo-reference tag is then parsed to sdf which is used by gazebo. There are [short forms](http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros) like the mu1 tag or kp tag which is parsed to [sdf](http://sdformat.org/spec?ver=1.5&elem=collision#ode_fdir1) as:
+Note in my project I use [urdf](http://wiki.ros.org/urdf/XML) for joints and links and for additional gazebo parameters I use the gazebo-reference tag (see for example the _/urdf/bb_double_wheel.gazebo.xacro_ file). Everything within the gazebo-reference tag is then parsed to sdf which is used by gazebo. There are [short forms](http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros) like the mu1 tag or kp tag which is parsed to [sdf](http://sdformat.org/spec?ver=1.5&elem=collision#ode_fdir1). An example snipped may look like:
 
 >         <surface>
 >           <friction>
