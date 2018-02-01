@@ -78,10 +78,18 @@ How to choose the KP, KD, Mu1, Mu2 factors of the ball, the surface and the subw
 [gazebo_params]: https://github.com/CesMak/bb/blob/master/img/Gazebo_Simulation_Params.png "Choose Gazebo Prams"
 
 What I currently found out about these params:
+
 | Gazebo-Refrence-URDF-Value | Description   | Unit |
 | ------------- |-------------| -------------|
 | start_rviz     | Start RVIZ | True |
 
+
+Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
+* ODE will automatically compute the first and second friction directions for us.
+
+* The two objects in collision each specify mu and mu2. Gazebo will choose the smallest mu and mu2 from the two colliding objects. -> This means I have to set the mu1 and mu2 value of the ball and the surface and the subwheels to the same value(mu1=mu2=1+e3)
+
+* The valid range of values for mu and mu2 is any non-negative number, where 0 equates to a friction-less contact and a large value approximates a surface with infinite friction. Tables of friction coefficient values for a variety of materials can be found in engineering handbooks or [online references](https://www.engineeringtoolbox.com/friction-coefficients-d_778.html).
 
 
 2. The Inertia's of the Robot
