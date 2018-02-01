@@ -1,4 +1,4 @@
-Hey, I would like to share my code of the simulation of a Ballbot. Unfortunately the Ballbot is currently not balancing that long (10sec at best). I am not sure what the reasons are, but I would be really happy if you just test it and play around with it -maybe you can tell me why it is not balancing.
+Hey, I would like to share my code of the simulation of a Ballbot in Gazebo. Unfortunately the Ballbot is currently not balancing that long (10sec at best). I am not sure what the reasons are, but I would be really happy if you just test it and play around with it -maybe you can tell me why it is not balancing.
 
 Please see the [Problems Area](https://github.com/CesMak/bb/wiki/Simulation#Problems) and feel free to write me an Email (MarkusLamprecht@live.de) if you have any improvements. 
 
@@ -69,9 +69,23 @@ In normal mode: Just RVIZ is started. This is a fast method to just see the robo
 ### Balancing Problems:
 There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
 
-1. The center of gravity 
+1. The Friction of the ball on the surface and the subwheels on the ground. 
+<a name="gazebo_params"></a>
+How to choose the KP, KD, Mu1, Mu2 factors of the ball, the surface and the subwheels correctly? I guess the factors(KP,..etc.) of the other links like the wheels for instance do not matter. Here is my current setup:
+
+![alt text][gazebo_params]
+
+[gazebo_params]: https://github.com/CesMak/bb/blob/master/img/Gazebo_Simulation_Params.png "Choose Gazebo Prams"
+
+What I currently found out about these params:
+| Gazebo-Refrence-URDF-Value | Description   | Unit |
+| ------------- |-------------| -------------|
+| start_rviz     | Start RVIZ | True |
+
+
+
 2. The Inertia's of the Robot
-3. The Friction of the ball on the surface and the subwheels on the ground
+3. The center of gravity 
 4. The Controller Tuning Factors K
 
 ### Problems with RVIZ:
@@ -79,6 +93,6 @@ There are probably many factor's which impact the balancing behaviour of a ballb
 1. The laserscan data point's are not displayed, although the /ballbot/sensor/scan_raw which publishes the laserscan messages seems to work well.
 2. How to display the Depth Information of the Realsense Camera in RVIZ? 
 3. If you just `roslaunch bb_description bb_rviz_only.launch` the wheels are not loaded in RVIZ is this due to the fact that there exist's no tf of them unless I also load the transmission link's? BTW start gazebo? 
-
+4. The Ball in RVIZ seems to jump. Do not know if this is because of the tf update rates of the ground truth? Moreover if the ball fells in gazebo it does not fell in rviz to the ground - any ideas why?
 
 
