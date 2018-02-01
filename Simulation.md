@@ -81,7 +81,11 @@ What I currently found out about these params:
 
 | Gazebo-Refrence-URDF-Value | Description   | Unit |
 | ------------- |-------------| -------------|
-| start_rviz     | Start RVIZ | True |
+| mu1    | Is the Coulomb friction coefficient for the first friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) |
+| mu2    | Is the Coulomb friction coefficient for the second friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) |
+| kp    |d | d |
+| kd    |d | d |
+| kp    |d | d |
 
 
 Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
