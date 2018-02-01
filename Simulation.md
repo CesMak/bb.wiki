@@ -30,8 +30,19 @@ In case of building errors feel free to write me an email: MarkusLamprecht@live.
 
 ### Run:
 Please be sure that if you open a new termial always source your setup. (Inside ballbot: source `devel/setup.bash`)
+
 * `roslaunch ballbot_gazebo ballbot.launch `
- 
+
+Starts launch file located in: _ballbot/src/ballbot/bb_simulation/launch/ballbot.launch_
+
+In normal mode: Rviz and Gazebo are startet. Note that Gazebo is started in paused mode which means that you have to unpause it for a short time in order to see the robots in RVIZ.
+
+If you want to start also plotjuggler or other nodes or do not load the ball etc. open the _ballbot.launch_ file and set the arguments:
+
+| Argument      | Description   | Initial Value 
+| ------------- |-------------| -------------|
+| start_rviz     | right-aligned | True |
+| start_rviz     | right-aligned | True |
 
 ## Simulation Problems:
 There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
