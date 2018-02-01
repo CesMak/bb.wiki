@@ -43,6 +43,8 @@ If you want to start also plotjuggler or other nodes or do not load the ball etc
 | ------------- |-------------| -------------|
 | start_rviz     | right-aligned | True |
 | start_rviz     | right-aligned | True |
+| start_rviz     | right-aligned | True |
+| start_rviz     | right-aligned | True |
 
 ## Simulation Problems:
 There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
