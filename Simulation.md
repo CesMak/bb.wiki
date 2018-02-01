@@ -33,6 +33,11 @@ Please be sure that if you open a new termial always source your setup. (Inside 
 
 * `roslaunch ballbot_gazebo ballbot.launch `
 
+![alt text][pic1]
+
+[pic1]: https://github.com/CesMak/bb/blob/master/img/ballbot_gazebo.png "Gazebo+Rviz"
+
+
 Starts launch file located in: _ballbot/src/ballbot/bb_simulation/launch/ballbot.launch_
 
 In normal mode: Rviz and Gazebo are startet. Note that Gazebo is started in paused mode which means that you have to unpause it for a short time in order to see the robots in RVIZ.
