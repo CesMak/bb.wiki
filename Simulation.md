@@ -4,7 +4,7 @@ Please see the [Problems Area](https://github.com/CesMak/bb/wiki/Simulation#Prob
 
 ![Ballbot Simulation](https://github.com/CesMak/bb/blob/master/img/Ballbot_SimulationRecap.gif)
 
-[**Installation youtube video**](dd)
+[**Installation youtube video**](https://www.youtube.com/watch?v=a7RVCsyNebY&feature=youtu.be)
 
 ## Prerequisites
 * Gazebo 7
