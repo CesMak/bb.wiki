@@ -1,1 +1,0 @@
-First I would like to thank Florian and Michael for building this ballbot with me :) 
