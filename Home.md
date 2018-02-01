@@ -1,1 +1,1 @@
-Welcome to the bb wiki!
+First I would like to thank Florian and Michael building this Ballbot with me:
