@@ -41,10 +41,21 @@ If you want to start also plotjuggler or other nodes or do not load the ball etc
 
 | Argument      | Description   | Initial Value 
 | ------------- |-------------| -------------|
-| start_rviz     | right-aligned | True |
-| start_rviz     | right-aligned | True |
-| start_rviz     | right-aligned | True |
-| start_rviz     | right-aligned | True |
+| start_rviz     | Start RVIZ | True |
+| start_rqt_multiplot     | Start RQT-Multiplot to plot data | False |
+| start_plotjuggler     | Start PlotJuggler to plot imu data etc. | False |
+| start_rqt_gui     | Start RQT-GUI to show a diagram of used nodes | False |
+| use_the_ball     | Load Ball as well? | True |
+| controller_type    | Choose which controller you want to use to control the ballbot.  | 2D |
+| motors_controller_type  | Choose the controller type of the wheels. | EffortJointInterface |
+| wheel_type_single  | If false double_wheel omni wheels are loaded with a 160mm diameter ball. If true single omni_wheels are loaded with a 140mm diameter ball and a different model. | False |
+
+* `roslaunch bb_description bb_rviz_only.launch`
+
+Starts launch file located in: _ballbot/src/ballbot/bb_descrpition/launch/bb_rviz_only.launch_
+
+In normal mode: Just RVIZ is started. This is a fast method to just see the robot without wheels. Wheels are loaded only if gazebo is started as well.
+
 
 ## Simulation Problems:
 There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
@@ -58,7 +69,7 @@ There are probably many factor's which impact the balancing behaviour of a ballb
 
 1. The laserscan data point's are not displayed, although the /ballbot/sensor/scan_raw which publishes the laserscan messages seems to work well.
 2. How to display the Depth Information of the Realsense Camera in RVIZ? 
-3. 
+3. If you just `roslaunch bb_description bb_rviz_only.launch` the wheels are not loaded in RVIZ is this due to the fact that there exist's no tf of them unless I also load the transmission link's? BTW start gazebo? 
 
 
 
