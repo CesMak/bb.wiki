@@ -2,7 +2,9 @@ Hey, I would like to share my code of the simulation of a Ballbot in Gazebo. Unf
 
 Please see the [Problems Area](https://github.com/CesMak/bb/wiki/Simulation#Problems) and feel free to write me an Email (MarkusLamprecht@live.de) if you have any improvements. 
 
-(Here youtube video link) 
+![Ballbot Simulation](http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif)
+
+[**Installation youtube video**](dd)
 
 ## Prerequisites
 * Gazebo 7
