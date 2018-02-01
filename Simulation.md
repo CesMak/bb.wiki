@@ -1,4 +1,4 @@
-Hey, I would like to share my code of the simulation of a Ballbot. Unfortunately the Ballbot is currently not balancing that long (10sec at best). I am not sure what the reasons are, but I would be really happy if you just test it and play around with it -maybe you can tell me why it is not balancing. Please see the Problems Area and feel free to write me an email(MarkusLamprecht@live.de) if you have any improvements. 
+Hey, I would like to share my code of the simulation of a Ballbot. Unfortunately the Ballbot is currently not balancing that long (10sec at best). I am not sure what the reasons are, but I would be really happy if you just test it and play around with it -maybe you can tell me why it is not balancing. Please see the [Problems Area](https://github.com/CesMak/bb/wiki/Simulation#Problems) and feel free to write me an email(MarkusLamprecht@live.de) if you have any improvements. 
 
 (Here youtube video link) 
 
@@ -62,7 +62,9 @@ Starts launch file located in: _ballbot/src/ballbot/bb_descrpition/launch/bb_rvi
 In normal mode: Just RVIZ is started. This is a fast method to just see the robot without wheels. Wheels are loaded only if gazebo is started as well.
 
 
-## Simulation Problems:
+## Problems:
+
+### Balancing Problems:
 There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
 
 1. The center of gravity 
@@ -70,7 +72,7 @@ There are probably many factor's which impact the balancing behaviour of a ballb
 3. The Friction of the ball on the surface and the subwheels on the ground
 4. The Controller Tuning Factors K
 
-## Problems with RVIZ:
+### Problems with RVIZ:
 
 1. The laserscan data point's are not displayed, although the /ballbot/sensor/scan_raw which publishes the laserscan messages seems to work well.
 2. How to display the Depth Information of the Realsense Camera in RVIZ? 
