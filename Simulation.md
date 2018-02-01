@@ -79,14 +79,16 @@ How to choose the KP, KD, Mu1, Mu2 factors of the ball, the surface and the subw
 
 What I currently found out about these params:
 
-| Gazebo-Refrence-URDF-Value | Description   | Unit |
-| ------------- |-------------| -------------|
-| mu1    | Is the Coulomb friction coefficient for the first friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) |
-| mu2    | Is the Coulomb friction coefficient for the second friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) |
-| kp    |d | d |
-| kd    |d | d |
-| kp    |d | d |
+| Gazebo-Refrence-URDF-Value | Description   | Unit | Example |
+| ------------- |-------------| -------------| --|
+| mu1    | Is the Coulomb friction coefficient for the first friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) | 0.6 (wood)
+| mu2    | Is the Coulomb friction coefficient for the second friction direction | [dimensionless scalar](https://socratic.org/questions/explain-why-the-coefficient-of-friction-has-no-units) | 0.6 (wood)
+| kp    |d | d |ex|
+| kd    |d | d | ex|
+| kp    |d | d |dd|
 
+Note in my project I use [urdf](http://wiki.ros.org/urdf/XML) for joints and links and for additional gazebo parameters I use the gazebo-reference tag (see for example the _bb_description/urdf/bb_double_wheel.gazebo.xacro _ file). Everything within the gazebo-reference tag is then parsed to sdf which is used by gazebo. There are [short forms](http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros) like the > <mu1> tag which is parsed to sdf as I guess: ??? **TODO** 
+The sdf file [specification](http://sdformat.org/spec?ver=1.5&elem=collision#ode_fdir1).
 
 Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
 * ODE will automatically compute the first and second friction directions for us.
@@ -95,6 +97,7 @@ Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
 
 * The valid range of values for mu and mu2 is any non-negative number, where 0 equates to a friction-less contact and a large value approximates a surface with infinite friction. Tables of friction coefficient values for a variety of materials can be found in engineering handbooks or [online references](https://www.engineeringtoolbox.com/friction-coefficients-d_778.html).
 
+* If you have a ball on a plate then I guess mu1 and mu2 should be chosen equally. 
 
 2. The Inertia's of the Robot
 3. The center of gravity 
