@@ -1,3 +1,7 @@
+Hey there I would like to share my code of the simulation of a Ballbot. Unfortunately the Ballbot is currently not balancing that long (10sec at best). I am not sure what the reasons are, but I would be really happy if you just test it and play around with it -maybe you can tell me why it is not balancing. Please see the Problems Area and feel free to write me an email(MarkusLamprecht@live.de) if you have any improvements. 
+
+(Here youtube video link) 
+
 ## Prerequisites
 * Gazebo 7
 * ROS - Kinetic
@@ -10,8 +14,8 @@ I only tested the simulation with Gazebo 7 and ROS - Kinetic.
 * sudo apt-get install ros-kinetic-plotjuggler
 * sudo apt-get install ros-kinetic-rqt-multiplot 
 
-### Build it:
-Open a terminal (STR+T) and paste the following inside:
+### Build:
+Open a terminal (STR+ALT+T) and paste the following inside:
 * mkdir ballbot
 * cd ballbot
 * git clone git@github.com:CesMak/bb.git .
@@ -23,6 +27,23 @@ Open a terminal (STR+T) and paste the following inside:
 In case of building errors feel free to write me an email: MarkusLamprecht@live.de
 
 * source devel/setup.bash
-* 
+
+### Run:
+
+
+## Simulation Problems:
+There are probably many factor's which impact the balancing behaviour of a ballbot. Here is a list of these factor's and some values which I am uncertain how to choose them correctly:
+
+1. The center of gravity 
+2. The Inertia's of the Robot
+3. The Friction of the ball on the surface and the subwheels on the ground
+4. The Controller Tuning Factors K
+
+## Problems with RVIZ:
+
+1. The laserscan data point's are not displayed, although the /ballbot/sensor/scan_raw which publishes the laserscan messages seems to work well.
+2. How to display the Depth Information of the Realsense Camera in RVIZ? 
+3. 
+
 
 
