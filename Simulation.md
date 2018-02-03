@@ -115,6 +115,10 @@ Additionally it says [here](http://gazebosim.org/tutorials?tut=friction):
 3. The center of gravity 
 4. The Controller Tuning Factors K
 
+### Solutions:
+1. Kp of the ball should be as high as possible -> no deformations on the ball (as assumpted see ethz paper), Kd should be 1 again cause of no deformations.
+
+
 ### Problems with RVIZ:
 
 1. The laserscan data point's are not displayed, although the /ballbot/sensor/scan_raw which publishes the laserscan messages seems to work well.
